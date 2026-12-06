@@ -15,6 +15,7 @@ Python 3.14.7
 1.144.1
 261c84cb1eddf11235f9e2c921425e9663fbe556
 x64
+```
 
 ## Reflection
 AI tools like GitHub Copilot can speed up coding by drafting starter functions and suggesting solutions quickly. However, AI-generated code can still contain logic bugs or miss edge cases, such as dividing by zero on an empty list. Running unit tests with `pytest` helps catch these issues early so you can verify that your code behaves properly before pushing it. Because of that, I treat AI suggestions as a starting point rather than something to trust blindly.
